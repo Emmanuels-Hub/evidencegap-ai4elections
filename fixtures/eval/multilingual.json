@@ -1,0 +1,25 @@
+{
+  "_readme": "20 short synthetic report sentences (5 each in Nigerian Pidgin, Hausa, Yoruba, Igbo) with the expected location code and event type. WRITTEN BY AN AI TOOL AND NOT CHECKED BY NATIVE SPEAKERS: the wording may be unnatural or wrong, and the gold labels are the author's reading. Five cases per language is a smoke test, not a measurement. All places are fictional.",
+  "cases": [
+    { "id": "pcm-1", "lang": "pcm", "text": "For PU-014 dem open voting for morning, but queue long well well.", "gold": { "locationCode": "PU-014", "eventType": "opening" } },
+    { "id": "pcm-2", "lang": "pcm", "text": "Dem don close PU-020 before people finish to vote.", "gold": { "locationCode": "PU-020", "eventType": "closing" } },
+    { "id": "pcm-3", "lang": "pcm", "text": "Machine no dey work for PU-031, people dey wait.", "gold": { "locationCode": "PU-031", "eventType": null } },
+    { "id": "pcm-4", "lang": "pcm", "text": "PU-007 open on time, the officers dey helpful.", "gold": { "locationCode": "PU-007", "eventType": "opening" } },
+    { "id": "pcm-5", "lang": "pcm", "text": "Dem don close PU-045 now now.", "gold": { "locationCode": "PU-045", "eventType": "closing" } },
+    { "id": "ha-1", "lang": "ha", "text": "An buɗe PU-012 da safe, amma jama'a da yawa suna jira.", "gold": { "locationCode": "PU-012", "eventType": "opening" } },
+    { "id": "ha-2", "lang": "ha", "text": "An rufe PU-018 kafin kowa ya gama zaɓe.", "gold": { "locationCode": "PU-018", "eventType": "closing" } },
+    { "id": "ha-3", "lang": "ha", "text": "Na'urar karanta katin ba ta aiki a PU-027.", "gold": { "locationCode": "PU-027", "eventType": null } },
+    { "id": "ha-4", "lang": "ha", "text": "PU-033 ya buɗe a kan lokaci, jami'ai sun taimaka.", "gold": { "locationCode": "PU-033", "eventType": "opening" } },
+    { "id": "ha-5", "lang": "ha", "text": "An rufe PU-041 da wuri.", "gold": { "locationCode": "PU-041", "eventType": "closing" } },
+    { "id": "yo-1", "lang": "yo", "text": "A ṣí PU-009 ní àárọ̀, ṣùgbọ́n ìlà gùn gan-an.", "gold": { "locationCode": "PU-009", "eventType": "opening" } },
+    { "id": "yo-2", "lang": "yo", "text": "Wọ́n ti PU-016 kí gbogbo èèyàn tó parí ìdìbò.", "gold": { "locationCode": "PU-016", "eventType": "closing" } },
+    { "id": "yo-3", "lang": "yo", "text": "Ẹ̀rọ kàdì kò ṣiṣẹ́ ní PU-024.", "gold": { "locationCode": "PU-024", "eventType": null } },
+    { "id": "yo-4", "lang": "yo", "text": "PU-036 ṣí ní àkókò, àwọn òṣìṣẹ́ sì ràn wá lọ́wọ́.", "gold": { "locationCode": "PU-036", "eventType": "opening" } },
+    { "id": "yo-5", "lang": "yo", "text": "Wọ́n ti PU-048 ní kùtùkùtù.", "gold": { "locationCode": "PU-048", "eventType": "closing" } },
+    { "id": "ig-1", "lang": "ig", "text": "Ha meghere PU-011 n'ụtụtụ, mana ọtụtụ mmadụ na-eche.", "gold": { "locationCode": "PU-011", "eventType": "opening" } },
+    { "id": "ig-2", "lang": "ig", "text": "Ha mechiri PU-019 tupu mmadụ niile ahụ ntuli aka.", "gold": { "locationCode": "PU-019", "eventType": "closing" } },
+    { "id": "ig-3", "lang": "ig", "text": "Igwe ịgụ kaadị adịghị arụ ọrụ na PU-029.", "gold": { "locationCode": "PU-029", "eventType": null } },
+    { "id": "ig-4", "lang": "ig", "text": "PU-038 meghere n'oge, ndị ọrụ nyere aka.", "gold": { "locationCode": "PU-038", "eventType": "opening" } },
+    { "id": "ig-5", "lang": "ig", "text": "Ha mechiri PU-044 n'oge ọ na-adịghị mma.", "gold": { "locationCode": "PU-044", "eventType": "closing" } }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "evidencegap",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "migrate": "echo \"No schema migrations: Firestore is schemaless (see docs/DATA_MODEL.md). Rules/indexes deploy via firebase deploy.\"",
+    "seed-demo": "node scripts/seed-demo.mjs",
+    "test": "vitest run --project unit",
+    "test:integration": "firebase emulators:exec --only firestore,storage --project demo-evidencegap \"vitest run --project integration\"",
+    "lint": "eslint .",
+    "typecheck": "tsc -b",
+    "eval": "vitest run --project eval",
+    "e2e": "node scripts/e2e.mjs",
+    "build": "npm run build -w @evidencegap/functions && npm run build -w @evidencegap/web",
+    "validate-pack": "python scripts/validate_pack.py",
+    "load-scenario": "node scripts/load-scenario.mjs",
+    "verify-setup": "node scripts/verify-setup.mjs",
+    "eval-triage": "esbuild scripts/eval-triage.mjs --bundle --platform=node --format=esm --packages=external --alias:@evidencegap/contracts=./packages/contracts/src/index.ts --alias:@evidencegap/domain=./packages/domain/src/index.ts --outfile=scripts/.eval-triage.bundle.mjs --log-level=error && node scripts/.eval-triage.bundle.mjs",
+    "eval-languages": "esbuild scripts/eval-languages.mjs --bundle --platform=node --format=esm --packages=external --alias:@evidencegap/contracts=./packages/contracts/src/index.ts --alias:@evidencegap/domain=./packages/domain/src/index.ts --outfile=scripts/.eval-languages.bundle.mjs --log-level=error && node scripts/.eval-languages.bundle.mjs",
+    "demo": "node scripts/demo.mjs",
+    "screenshots": "node scripts/screenshots.mjs",
+    "predeploy": "node scripts/predeploy-check.mjs",
+    "speech-audio": "esbuild scripts/generate-speech.mjs --bundle --platform=node --format=esm --packages=external --alias:@evidencegap/contracts=./packages/contracts/src/index.ts --alias:@evidencegap/domain=./packages/domain/src/index.ts --outfile=scripts/.generate-speech.bundle.mjs --log-level=error && node scripts/.generate-speech.bundle.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@firebase/rules-unit-testing": "6.0.0",
+    "@types/node": "^24.0.0",
+    "axe-core": "4.14.0",
+    "eslint": "10.14.0",
+    "firebase-tools": "15.36.0",
+    "playwright-core": "1.65.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.72.2",
+    "vitest": "5.1.0"
+  }
+}

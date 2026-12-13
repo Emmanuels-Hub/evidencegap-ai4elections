@@ -1,0 +1,34 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isMember(orgId, projectId) {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/orgs/$(orgId)/projects/$(projectId)/members/$(request.auth.uid))
+        && get(/databases/$(database)/documents/orgs/$(orgId)/projects/$(projectId)/members/$(request.auth.uid)).data.active == true;
+    }
+    function role(orgId, projectId) {
+      return get(/databases/$(database)/documents/orgs/$(orgId)/projects/$(projectId)/members/$(request.auth.uid)).data.role;
+    }
+
+    // Functions (admin SDK) are the only writers. Rules are defence in depth for reads.
+    match /orgs/{orgId}/projects/{projectId}/members/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid && isMember(orgId, projectId);
+      allow write: if false;
+    }
+    // Audit events: reviewer and admin only (docs/SECURITY.md).
+    match /orgs/{orgId}/projects/{projectId}/audit_events/{doc=**} {
+      allow read: if isMember(orgId, projectId) && role(orgId, projectId) in ['reviewer', 'admin'];
+      allow write: if false;
+    }
+    // Everything else under a project: analyst+ may read; contributors only reach their own data via functions.
+    // meta (audit counter), outbox_jobs and idempotency_records are internal and excluded, so never client-readable.
+    match /orgs/{orgId}/projects/{projectId}/{collection}/{doc=**} {
+      allow read: if !(collection in ['members', 'audit_events', 'meta', 'outbox_jobs', 'idempotency_records', 'rate_limits', 'deletions', 'deletion_ledger', 'complaints', 'complaint_revisions'])
+        && isMember(orgId, projectId) && role(orgId, projectId) in ['analyst', 'reviewer', 'admin'];
+      allow write: if false;
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

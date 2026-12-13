@@ -1,0 +1,4 @@
+{
+  "_readme": "Interface sentences a NAMED PERSON has approved for recording, per language. Each entry: { lang, key (the interface string id), textKey (fingerprint of the approved wording), reviewedBy, reviewedOn (YYYY-MM-DD) }. Empty on purpose: nothing has been approved. Editing a sentence invalidates its approval. Only English (Nigeria) has an Azure voice; Pidgin uses it and stays labelled approximate.",
+  "approved": []
+}

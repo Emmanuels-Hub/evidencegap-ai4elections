@@ -1,0 +1,87 @@
+{
+  "generatedAt": "2026-11-24T08:17:16.957Z",
+  "provider": {
+    "mode": "mock",
+    "model": "mock-deterministic"
+  },
+  "devCount": 273,
+  "holdoutCount": 127,
+  "invalid": 0,
+  "errors": 0,
+  "seconds": 0,
+  "category": {
+    "accuracy": 1,
+    "macroF1": 1,
+    "perCategory": [
+      {
+        "category": "logistics_delay",
+        "n": 22,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      {
+        "category": "positive_practice",
+        "n": 21,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      {
+        "category": "intimidation",
+        "n": 14,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      {
+        "category": "information_gap",
+        "n": 19,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      {
+        "category": "accessibility_barrier",
+        "n": 16,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      {
+        "category": "equipment_failure",
+        "n": 17,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      {
+        "category": "queue_management",
+        "n": 18,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      {
+        "category": "other",
+        "n": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      }
+    ]
+  },
+  "severity": {
+    "exact": 0.5984251968503937,
+    "within1": 1,
+    "mae": 0.4015748031496063,
+    "oracleCategoryMajorityExact": 0.5984251968503937,
+    "globalMajorityExact": 0.2125984251968504
+  },
+  "urgent3to4": {
+    "precision": 0.9148936170212766,
+    "recall": 0.7962962962962963,
+    "n": 54
+  },
+  "confusion": {}
+}

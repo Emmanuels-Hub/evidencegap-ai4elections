@@ -1,0 +1,1 @@
+- [Hackathon data attribution: fixtures/hackathon/* are from the Rise Networks AI4Elections starter pack, CC BY 4.0.]

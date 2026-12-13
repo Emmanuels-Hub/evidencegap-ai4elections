@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-types
+lib
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.firebase
+*-debug.log
+firebase-export-*
+
+# recorded demo video (large; upload it with the submission instead)
+submission/video/

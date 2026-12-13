@@ -1,0 +1,588 @@
+{
+  "synthetic": true,
+  "project": "demo-election",
+  "plan_version": "plan-1",
+  "timezone": "Africa/Lagos",
+  "expected_slots": [
+    {
+      "id": "S-001",
+      "location_id": "PU-001",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-002",
+      "location_id": "PU-002",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-003",
+      "location_id": "PU-003",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-004",
+      "location_id": "PU-004",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-005",
+      "location_id": "PU-005",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-006",
+      "location_id": "PU-006",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-007",
+      "location_id": "PU-007",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-008",
+      "location_id": "PU-008",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-009",
+      "location_id": "PU-009",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-010",
+      "location_id": "PU-010",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-011",
+      "location_id": "PU-011",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-012",
+      "location_id": "PU-012",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-013",
+      "location_id": "PU-013",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-014",
+      "location_id": "PU-014",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-015",
+      "location_id": "PU-015",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-016",
+      "location_id": "PU-016",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-017",
+      "location_id": "PU-017",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-018",
+      "location_id": "PU-018",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-019",
+      "location_id": "PU-019",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-020",
+      "location_id": "PU-020",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-021",
+      "location_id": "PU-021",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-022",
+      "location_id": "PU-022",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-023",
+      "location_id": "PU-023",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-024",
+      "location_id": "PU-024",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-025",
+      "location_id": "PU-025",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-026",
+      "location_id": "PU-026",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-027",
+      "location_id": "PU-027",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-028",
+      "location_id": "PU-028",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-029",
+      "location_id": "PU-029",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-030",
+      "location_id": "PU-030",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-031",
+      "location_id": "PU-031",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-032",
+      "location_id": "PU-032",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-033",
+      "location_id": "PU-033",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-034",
+      "location_id": "PU-034",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-035",
+      "location_id": "PU-035",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-036",
+      "location_id": "PU-036",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-037",
+      "location_id": "PU-037",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-038",
+      "location_id": "PU-038",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-039",
+      "location_id": "PU-039",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    },
+    {
+      "id": "S-040",
+      "location_id": "PU-040",
+      "event_type": "opening",
+      "starts_at": "2026-12-01T08:00:00+01:00",
+      "ends_at": "2026-12-01T12:00:00+01:00",
+      "applicable": true
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E-001",
+      "location_id": "PU-001",
+      "source_id": "OBS-001",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-001, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-002",
+      "location_id": "PU-002",
+      "source_id": "OBS-002",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-002, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-003",
+      "location_id": "PU-003",
+      "source_id": "OBS-003",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-003, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-004",
+      "location_id": "PU-004",
+      "source_id": "OBS-004",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-004, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-005",
+      "location_id": "PU-005",
+      "source_id": "OBS-005",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-005, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-006",
+      "location_id": "PU-006",
+      "source_id": "OBS-006",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-006, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-007",
+      "location_id": "PU-007",
+      "source_id": "OBS-007",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-007, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-008",
+      "location_id": "PU-008",
+      "source_id": "OBS-008",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-008, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-009",
+      "location_id": "PU-009",
+      "source_id": "OBS-009",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-009, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-010",
+      "location_id": "PU-010",
+      "source_id": "OBS-010",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-010, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-011",
+      "location_id": "PU-011",
+      "source_id": "OBS-011",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-011, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-012",
+      "location_id": "PU-012",
+      "source_id": "OBS-012",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-012, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-013",
+      "location_id": "PU-013",
+      "source_id": "OBS-013",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-013, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-014",
+      "location_id": "PU-014",
+      "source_id": "OBS-014",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-014, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-015",
+      "location_id": "PU-015",
+      "source_id": "OBS-015",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-015, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-016",
+      "location_id": "PU-016",
+      "source_id": "OBS-016",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-016, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-017",
+      "location_id": "PU-017",
+      "source_id": "OBS-017",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-017, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-018",
+      "location_id": "PU-018",
+      "source_id": "OBS-018",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-018, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-019",
+      "location_id": "PU-019",
+      "source_id": "OBS-019",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-019, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-020",
+      "location_id": "PU-020",
+      "source_id": "OBS-020",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-020, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-021",
+      "location_id": "PU-021",
+      "source_id": "OBS-021",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-021, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-022",
+      "location_id": "PU-022",
+      "source_id": "OBS-022",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-022, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-023",
+      "location_id": "PU-023",
+      "source_id": "OBS-023",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-023, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-024",
+      "location_id": "PU-024",
+      "source_id": "OBS-024",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-024, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-025",
+      "location_id": "PU-025",
+      "source_id": "OBS-025",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-025, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-026",
+      "location_id": "PU-026",
+      "source_id": "OBS-026",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-026, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-027",
+      "location_id": "PU-027",
+      "source_id": "OBS-027",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-027, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    },
+    {
+      "id": "E-028",
+      "location_id": "PU-028",
+      "source_id": "OBS-028",
+      "event_time": "2026-12-01T08:30:00+01:00",
+      "text": "At fictional polling unit PU-028, voting opened at 08:30 WAT on 1 December 2026.",
+      "claim_confirmed": true,
+      "eligibility": "active"
+    }
+  ],
+  "expected": {
+    "covered": 28,
+    "applicable": 40,
+    "missing": 12,
+    "coverage_percent": 70
+  }
+}

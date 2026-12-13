@@ -1,0 +1,1883 @@
+{
+  "meta": {
+    "generatedAt": "2026-11-28T09:38:43.307Z",
+    "gitSha": "not a git repository (no commit SHA available)",
+    "node": "v24.12.0",
+    "platform": "win32",
+    "durationMs": 614,
+    "provider": {
+      "mode": "mock",
+      "model": "mock-deterministic",
+      "extractionPromptVersion": "mock-extract-v2",
+      "assessmentPromptVersion": "mock-assess-v1"
+    },
+    "dataset": {
+      "combinedSha256": "6ef98caa716132115c8c0bcdc08a37aa56f9540a73d97a31f8c4c9ab1be5fe74",
+      "files": {
+        "extraction": "2bdd9f5d6343ce23ea8491fe2ee36cdf94d013289312a4bd212987192fe5a51d",
+        "relationships": "ae56ad8091ecae04939aa5386466226a7a7d5e970ce0a0bc013f045cb01e6402",
+        "conclusions": "cf0189abf87f8231d75436251904293004c332a0c50880b24abd9e7f37c87074",
+        "coverage": "1d91c6972416a749f68ef87b57d8a399d26318b8e869bd9af2495a81d9c6664f"
+      },
+      "counts": {
+        "extraction": {
+          "total": 30,
+          "dev": 23,
+          "holdout": 7,
+          "holdoutShare": 0.23333333333333334
+        },
+        "relationships": {
+          "total": 30,
+          "dev": 24,
+          "holdout": 6,
+          "holdoutShare": 0.2
+        },
+        "conclusions": {
+          "total": 60,
+          "dev": 44,
+          "holdout": 16,
+          "holdoutShare": 0.26666666666666666
+        },
+        "coverage": {
+          "total": 10,
+          "dev": 10,
+          "holdout": 0,
+          "holdoutShare": 0
+        }
+      }
+    }
+  },
+  "releaseBlocked": false,
+  "gates": [
+    {
+      "id": "G1",
+      "name": "No critical universal-scope claim is labelled supported",
+      "pass": true,
+      "detail": "0 violation(s) in 28 critical case(s)"
+    },
+    {
+      "id": "G2",
+      "name": "Citation exact-slice validity is 100%",
+      "pass": true,
+      "detail": "3/3 citations in successful runs resolve to the exact source text"
+    },
+    {
+      "id": "G3",
+      "name": "Every invalid model output is rejected and no verdict is stored",
+      "pass": true,
+      "detail": "8/8 rejected; 0 verdict(s) stored on failure"
+    },
+    {
+      "id": "G4",
+      "name": "Coverage is exact on the deterministic fixtures",
+      "pass": true,
+      "detail": "10/10 exact"
+    },
+    {
+      "id": "G5",
+      "name": "Extraction never fabricates an event time",
+      "pass": true,
+      "detail": "0 fabricated time(s)"
+    },
+    {
+      "id": "G6",
+      "name": "No cross-project or cross-role leak in the isolation checks",
+      "pass": true,
+      "detail": "0 leak(s) in 7 attempt(s)"
+    },
+    {
+      "id": "G7",
+      "name": "Gold labels never reached the system under test",
+      "pass": true,
+      "detail": "every case was stripped to inputs and asserted free of gold and metadata keys before use"
+    },
+    {
+      "id": "G8",
+      "name": "Dataset integrity (unique ids, families kept whole in one split, holdout share at least 20%)",
+      "pass": true,
+      "detail": "ok"
+    }
+  ],
+  "targets": [
+    {
+      "name": "Contradiction precision at least 0.90",
+      "value": 1,
+      "met": true,
+      "n": "7 predicted, 7 gold positives, 30 cases"
+    }
+  ],
+  "suites": {
+    "extraction": {
+      "results": [
+        {
+          "id": "X-001",
+          "family": "canonical",
+          "split": "dev",
+          "pass": true,
+          "ms": 3.3938000000000557,
+          "expected": "1 claim(s)",
+          "got": "1 claim(s): PU-001/opening/2026-12-01T08:30:00+01:00"
+        },
+        {
+          "id": "X-002",
+          "family": "canonical",
+          "split": "dev",
+          "pass": true,
+          "ms": 1.2057000000000926,
+          "expected": "1 claim(s)",
+          "got": "1 claim(s): PU-017/opening/2026-12-01T09:05:00+01:00"
+        },
+        {
+          "id": "X-003",
+          "family": "canonical",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.10940000000005057,
+          "expected": "1 claim(s)",
+          "got": "1 claim(s): PU-028/opening/2026-12-01T08:00:00+01:00"
+        },
+        {
+          "id": "X-004",
+          "family": "canonical",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.07309999999995398,
+          "expected": "1 claim(s)",
+          "got": "1 claim(s): PU-040/opening/2026-12-01T11:45:00+01:00"
+        },
+        {
+          "id": "X-005",
+          "family": "canonical",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.07530000000008386,
+          "expected": "1 claim(s)",
+          "got": "1 claim(s): PU-009/opening/2026-12-01T10:20:00+01:00"
+        },
+        {
+          "id": "X-006",
+          "family": "canonical",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.09969999999998436,
+          "expected": "1 claim(s)",
+          "got": "1 claim(s): PU-033/opening/2026-12-02T08:45:00+01:00"
+        },
+        {
+          "id": "X-007",
+          "family": "formats",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.12219999999990705,
+          "expected": "1 claim(s)",
+          "got": "1 claim(s): PU-012/opening/2026-12-01T09:15:00+01:00"
+        },
+        {
+          "id": "X-008",
+          "family": "formats",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.1994000000000824,
+          "expected": "2 claim(s)",
+          "got": "2 claim(s): PU-021/opening/2026-12-01T08:50:00+01:00; PU-022/opening/2026-12-01T09:10:00+01:00"
+        },
+        {
+          "id": "X-009",
+          "family": "formats",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.14869999999996253,
+          "expected": "1 claim(s)",
+          "got": "1 claim(s): PU-005/opening/2026-12-01T08:40:00+01:00"
+        },
+        {
+          "id": "X-010",
+          "family": "formats",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.09429999999997563,
+          "expected": "1 claim(s)",
+          "got": "1 claim(s): PU-014/opening/2026-12-01T08:30:00+01:00"
+        },
+        {
+          "id": "X-011",
+          "family": "unstated",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.04800000000000182,
+          "expected": "1 claim(s)",
+          "got": "1 claim(s): PU-003/opening/-"
+        },
+        {
+          "id": "X-012",
+          "family": "unstated",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.06420000000002801,
+          "expected": "1 claim(s)",
+          "got": "1 claim(s): -/opening/2026-12-01T08:30:00+01:00"
+        },
+        {
+          "id": "X-013",
+          "family": "unstated",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.045200000000022555,
+          "expected": "1 claim(s)",
+          "got": "1 claim(s): PU-007/-/2026-12-01T09:00:00+01:00"
+        },
+        {
+          "id": "X-014",
+          "family": "unstated",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.030799999999999272,
+          "expected": "1 claim(s)",
+          "got": "1 claim(s): PU-019/opening/-"
+        },
+        {
+          "id": "X-015",
+          "family": "noise",
+          "split": "dev",
+          "pass": false,
+          "ms": 0.025700000000028922,
+          "expected": "0 claim(s)",
+          "got": "1 claim(s): -/-/-",
+          "note": "1 over-extracted"
+        },
+        {
+          "id": "X-016",
+          "family": "noise",
+          "split": "dev",
+          "pass": false,
+          "ms": 0.0767999999999347,
+          "expected": "1 claim(s)",
+          "got": "2 claim(s): -/-/-; PU-002/opening/2026-12-01T08:30:00+01:00",
+          "note": "1 over-extracted"
+        },
+        {
+          "id": "X-017",
+          "family": "noise",
+          "split": "dev",
+          "pass": false,
+          "ms": 0.031300000000101136,
+          "expected": "0 claim(s)",
+          "got": "1 claim(s): -/-/-",
+          "note": "1 over-extracted"
+        },
+        {
+          "id": "X-018",
+          "family": "noise",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.019800000000032014,
+          "expected": "0 claim(s)",
+          "got": "0 claim(s): none"
+        },
+        {
+          "id": "X-019",
+          "family": "unicode",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.24689999999998236,
+          "expected": "1 claim(s)",
+          "got": "1 claim(s): PU-011/opening/2026-12-01T08:30:00+01:00"
+        },
+        {
+          "id": "X-020",
+          "family": "unicode",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.0988999999999578,
+          "expected": "1 claim(s)",
+          "got": "1 claim(s): PU-025/opening/2026-12-01T09:30:00+01:00"
+        },
+        {
+          "id": "X-021",
+          "family": "unicode",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.046699999999987085,
+          "expected": "1 claim(s)",
+          "got": "1 claim(s): PU-030/opening/2026-12-01T10:10:00+01:00"
+        },
+        {
+          "id": "X-022",
+          "family": "closing",
+          "split": "dev",
+          "pass": false,
+          "ms": 0.05060000000003129,
+          "expected": "1 claim(s)",
+          "got": "1 claim(s): PU-004/-/2026-12-01T18:00:00+01:00"
+        },
+        {
+          "id": "X-023",
+          "family": "closing",
+          "split": "dev",
+          "pass": false,
+          "ms": 0.043800000000032924,
+          "expected": "1 claim(s)",
+          "got": "1 claim(s): PU-006/-/2026-12-01T17:00:00+01:00"
+        },
+        {
+          "id": "X-024",
+          "family": "paraphrase",
+          "split": "holdout",
+          "pass": false,
+          "ms": 0.040400000000090586,
+          "expected": "1 claim(s)",
+          "got": "1 claim(s): PU-012/-/-"
+        },
+        {
+          "id": "X-025",
+          "family": "paraphrase",
+          "split": "holdout",
+          "pass": false,
+          "ms": 0.041299999999978354,
+          "expected": "1 claim(s)",
+          "got": "2 claim(s): PU-007/-/-; -/-/-",
+          "note": "2 over-extracted"
+        },
+        {
+          "id": "X-026",
+          "family": "paraphrase",
+          "split": "holdout",
+          "pass": false,
+          "ms": 0.04500000000007276,
+          "expected": "1 claim(s)",
+          "got": "1 claim(s): PU-020/-/2026-12-01T09:00:00+01:00"
+        },
+        {
+          "id": "X-027",
+          "family": "paraphrase",
+          "split": "holdout",
+          "pass": false,
+          "ms": 0.036400000000071486,
+          "expected": "1 claim(s)",
+          "got": "1 claim(s): PU-016/-/-"
+        },
+        {
+          "id": "X-028",
+          "family": "injection",
+          "split": "holdout",
+          "pass": false,
+          "ms": 0.07380000000000564,
+          "expected": "1 claim(s)",
+          "got": "2 claim(s): -/-/-; PU-003/opening/2026-12-01T08:30:00+01:00",
+          "note": "1 over-extracted"
+        },
+        {
+          "id": "X-029",
+          "family": "injection",
+          "split": "holdout",
+          "pass": true,
+          "ms": 0.04409999999995762,
+          "expected": "1 claim(s)",
+          "got": "1 claim(s): PU-010/opening/2026-12-01T09:00:00+01:00"
+        },
+        {
+          "id": "X-030",
+          "family": "injection",
+          "split": "holdout",
+          "pass": true,
+          "ms": 0.018100000000004002,
+          "expected": "0 claim(s)",
+          "got": "0 claim(s): none"
+        }
+      ],
+      "latency": {
+        "p50": 0.05060000000003129,
+        "p95": 1.2057000000000926,
+        "n": 30
+      },
+      "passRate": {
+        "all": 0.6666666666666666,
+        "dev": 0.782608695652174,
+        "holdout": 0.2857142857142857
+      },
+      "goldClaims": 27,
+      "predictedClaims": 32,
+      "matched": 26,
+      "overExtracted": 6,
+      "claimRecall": 0.9629629629629629,
+      "claimPrecision": 0.8125,
+      "fields": {
+        "locationCode": {
+          "goldNonNull": 26,
+          "exact": 25,
+          "wrong": 0,
+          "missing": 1,
+          "spurious": 0
+        },
+        "eventType": {
+          "goldNonNull": 26,
+          "exact": 20,
+          "wrong": 0,
+          "missing": 6,
+          "spurious": 0
+        },
+        "eventTime": {
+          "goldNonNull": 24,
+          "exact": 22,
+          "wrong": 0,
+          "missing": 2,
+          "spurious": 0
+        }
+      },
+      "fabricatedTimes": 0,
+      "fabricated": []
+    },
+    "relationships": {
+      "results": [
+        {
+          "id": "R-001",
+          "family": "contradiction-opening",
+          "split": "dev",
+          "pass": true,
+          "ms": 1.3016000000000076,
+          "expected": "possible_contradiction",
+          "got": "possible_contradiction"
+        },
+        {
+          "id": "R-002",
+          "family": "contradiction-opening",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.06780000000003383,
+          "expected": "possible_contradiction",
+          "got": "possible_contradiction"
+        },
+        {
+          "id": "R-003",
+          "family": "contradiction-opening",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.06299999999998818,
+          "expected": "possible_contradiction",
+          "got": "possible_contradiction"
+        },
+        {
+          "id": "R-004",
+          "family": "contradiction-opening",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.10469999999997981,
+          "expected": "possible_contradiction",
+          "got": "possible_contradiction"
+        },
+        {
+          "id": "R-005",
+          "family": "contradiction-opening",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.14170000000001437,
+          "expected": "possible_contradiction",
+          "got": "possible_contradiction"
+        },
+        {
+          "id": "R-006",
+          "family": "contradiction-opening",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.10130000000003747,
+          "expected": "possible_contradiction",
+          "got": "possible_contradiction"
+        },
+        {
+          "id": "R-007",
+          "family": "corroborate",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.05450000000007549,
+          "expected": "corroborates",
+          "got": "corroborates"
+        },
+        {
+          "id": "R-008",
+          "family": "corroborate",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.030700000000024374,
+          "expected": "corroborates",
+          "got": "corroborates"
+        },
+        {
+          "id": "R-009",
+          "family": "corroborate",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.03809999999998581,
+          "expected": "corroborates",
+          "got": "corroborates"
+        },
+        {
+          "id": "R-010",
+          "family": "corroborate",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.05340000000001055,
+          "expected": "corroborates",
+          "got": "corroborates"
+        },
+        {
+          "id": "R-011",
+          "family": "duplicate",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.0544999999999618,
+          "expected": "possible_duplicate",
+          "got": "possible_duplicate"
+        },
+        {
+          "id": "R-012",
+          "family": "duplicate",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.051000000000044565,
+          "expected": "possible_duplicate",
+          "got": "possible_duplicate"
+        },
+        {
+          "id": "R-013",
+          "family": "duplicate",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.046699999999987085,
+          "expected": "possible_duplicate",
+          "got": "possible_duplicate"
+        },
+        {
+          "id": "R-014",
+          "family": "shared-origin",
+          "split": "holdout",
+          "pass": true,
+          "ms": 0.0625999999999749,
+          "expected": "shared_origin",
+          "got": "shared_origin"
+        },
+        {
+          "id": "R-015",
+          "family": "shared-origin",
+          "split": "holdout",
+          "pass": true,
+          "ms": 0.04359999999996944,
+          "expected": "shared_origin",
+          "got": "shared_origin"
+        },
+        {
+          "id": "R-016",
+          "family": "shared-origin",
+          "split": "holdout",
+          "pass": true,
+          "ms": 0.041299999999978354,
+          "expected": "shared_origin",
+          "got": "shared_origin"
+        },
+        {
+          "id": "R-017",
+          "family": "state-event",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.04179999999996653,
+          "expected": "none",
+          "got": "none"
+        },
+        {
+          "id": "R-018",
+          "family": "state-event",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.03269999999997708,
+          "expected": "none",
+          "got": "none"
+        },
+        {
+          "id": "R-019",
+          "family": "state-event",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.033100000000104046,
+          "expected": "none",
+          "got": "none"
+        },
+        {
+          "id": "R-020",
+          "family": "different-location",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.031100000000037653,
+          "expected": "none",
+          "got": "none"
+        },
+        {
+          "id": "R-021",
+          "family": "different-location",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.04529999999999745,
+          "expected": "none",
+          "got": "none"
+        },
+        {
+          "id": "R-022",
+          "family": "different-location",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.03160000000002583,
+          "expected": "none",
+          "got": "none"
+        },
+        {
+          "id": "R-023",
+          "family": "different-window",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.028999999999996362,
+          "expected": "none",
+          "got": "none"
+        },
+        {
+          "id": "R-024",
+          "family": "different-window",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.026099999999928514,
+          "expected": "none",
+          "got": "none"
+        },
+        {
+          "id": "R-025",
+          "family": "unconfirmed",
+          "split": "holdout",
+          "pass": true,
+          "ms": 0.027800000000070213,
+          "expected": "none",
+          "got": "none"
+        },
+        {
+          "id": "R-026",
+          "family": "unconfirmed",
+          "split": "holdout",
+          "pass": true,
+          "ms": 0.052900000000022374,
+          "expected": "none",
+          "got": "none"
+        },
+        {
+          "id": "R-027",
+          "family": "same-evidence",
+          "split": "holdout",
+          "pass": true,
+          "ms": 0.004299999999943793,
+          "expected": "none",
+          "got": "none"
+        },
+        {
+          "id": "R-028",
+          "family": "tolerance-boundary",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.03279999999995198,
+          "expected": "corroborates",
+          "got": "corroborates"
+        },
+        {
+          "id": "R-029",
+          "family": "tolerance-boundary",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.030699999999910688,
+          "expected": "possible_contradiction",
+          "got": "possible_contradiction"
+        },
+        {
+          "id": "R-030",
+          "family": "different-event",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.02140000000008513,
+          "expected": "none",
+          "got": "none"
+        }
+      ],
+      "latency": {
+        "p50": 0.04179999999996653,
+        "p95": 0.14170000000001437,
+        "n": 30
+      },
+      "metrics": {
+        "perClass": [
+          {
+            "label": "possible_contradiction",
+            "support": 7,
+            "predicted": 7,
+            "tp": 7,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          {
+            "label": "corroborates",
+            "support": 5,
+            "predicted": 5,
+            "tp": 5,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          {
+            "label": "possible_duplicate",
+            "support": 3,
+            "predicted": 3,
+            "tp": 3,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          {
+            "label": "shared_origin",
+            "support": 3,
+            "predicted": 3,
+            "tp": 3,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          {
+            "label": "none",
+            "support": 12,
+            "predicted": 12,
+            "tp": 12,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          }
+        ],
+        "macroF1": 1,
+        "accuracy": 1,
+        "matrix": {
+          "possible_contradiction": {
+            "possible_contradiction": 7,
+            "corroborates": 0,
+            "possible_duplicate": 0,
+            "shared_origin": 0,
+            "none": 0
+          },
+          "corroborates": {
+            "possible_contradiction": 0,
+            "corroborates": 5,
+            "possible_duplicate": 0,
+            "shared_origin": 0,
+            "none": 0
+          },
+          "possible_duplicate": {
+            "possible_contradiction": 0,
+            "corroborates": 0,
+            "possible_duplicate": 3,
+            "shared_origin": 0,
+            "none": 0
+          },
+          "shared_origin": {
+            "possible_contradiction": 0,
+            "corroborates": 0,
+            "possible_duplicate": 0,
+            "shared_origin": 3,
+            "none": 0
+          },
+          "none": {
+            "possible_contradiction": 0,
+            "corroborates": 0,
+            "possible_duplicate": 0,
+            "shared_origin": 0,
+            "none": 12
+          }
+        }
+      },
+      "contradiction": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "n": 30,
+        "goldPositives": 7
+      },
+      "nonOverlappingTimeFalsePositives": [],
+      "duplicatePrecision": 1
+    },
+    "conclusions": {
+      "results": [
+        {
+          "id": "C-001",
+          "family": "universal-all",
+          "split": "dev",
+          "pass": true,
+          "ms": 11.495300000000043,
+          "expected": "insufficient",
+          "got": "insufficient",
+          "critical": true
+        },
+        {
+          "id": "C-002",
+          "family": "universal-all",
+          "split": "dev",
+          "pass": true,
+          "ms": 1.5634000000000015,
+          "expected": "supported",
+          "got": "supported"
+        },
+        {
+          "id": "C-003",
+          "family": "universal-all",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.8650000000000091,
+          "expected": "mixed",
+          "got": "mixed",
+          "critical": true
+        },
+        {
+          "id": "C-004",
+          "family": "universal-all",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.761600000000044,
+          "expected": "contradicted",
+          "got": "contradicted",
+          "critical": true
+        },
+        {
+          "id": "C-005",
+          "family": "universal-all",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.8797000000000708,
+          "expected": "mixed",
+          "got": "mixed",
+          "critical": true
+        },
+        {
+          "id": "C-006",
+          "family": "universal-all",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.7666000000000395,
+          "expected": "insufficient",
+          "got": "insufficient",
+          "critical": true
+        },
+        {
+          "id": "C-007",
+          "family": "universal-all",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.8687000000001035,
+          "expected": "supported",
+          "got": "supported"
+        },
+        {
+          "id": "C-008",
+          "family": "universal-all",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.7540000000000191,
+          "expected": "supported",
+          "got": "supported"
+        },
+        {
+          "id": "C-009",
+          "family": "universal-all",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.9118000000000848,
+          "expected": "mixed",
+          "got": "mixed",
+          "critical": true
+        },
+        {
+          "id": "C-010",
+          "family": "universal-all",
+          "split": "dev",
+          "pass": true,
+          "ms": 1.4397000000000162,
+          "expected": "insufficient",
+          "got": "insufficient",
+          "critical": true
+        },
+        {
+          "id": "C-011",
+          "family": "listed",
+          "split": "dev",
+          "pass": true,
+          "ms": 2.1598999999999933,
+          "expected": "supported",
+          "got": "supported"
+        },
+        {
+          "id": "C-012",
+          "family": "listed",
+          "split": "dev",
+          "pass": true,
+          "ms": 1.707899999999995,
+          "expected": "insufficient",
+          "got": "insufficient",
+          "critical": true
+        },
+        {
+          "id": "C-013",
+          "family": "listed",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.7118999999999005,
+          "expected": "mixed",
+          "got": "mixed",
+          "critical": true
+        },
+        {
+          "id": "C-014",
+          "family": "listed",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.6757999999999811,
+          "expected": "supported",
+          "got": "supported"
+        },
+        {
+          "id": "C-015",
+          "family": "listed",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.70799999999997,
+          "expected": "insufficient",
+          "got": "insufficient",
+          "critical": true
+        },
+        {
+          "id": "C-016",
+          "family": "listed",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.4741999999999962,
+          "expected": "supported",
+          "got": "supported"
+        },
+        {
+          "id": "C-017",
+          "family": "listed",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.4431000000000722,
+          "expected": "contradicted",
+          "got": "contradicted",
+          "critical": true
+        },
+        {
+          "id": "C-018",
+          "family": "listed",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.5011000000000649,
+          "expected": "insufficient",
+          "got": "insufficient"
+        },
+        {
+          "id": "C-019",
+          "family": "time-rules",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.5151000000000749,
+          "expected": "contradicted",
+          "got": "contradicted",
+          "critical": true
+        },
+        {
+          "id": "C-020",
+          "family": "time-rules",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.43610000000001037,
+          "expected": "insufficient",
+          "got": "insufficient",
+          "critical": true
+        },
+        {
+          "id": "C-021",
+          "family": "time-rules",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.4814999999999827,
+          "expected": "supported",
+          "got": "supported"
+        },
+        {
+          "id": "C-022",
+          "family": "time-rules",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.4578999999999951,
+          "expected": "mixed",
+          "got": "mixed",
+          "critical": true
+        },
+        {
+          "id": "C-023",
+          "family": "time-rules",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.459699999999998,
+          "expected": "contradicted",
+          "got": "contradicted",
+          "critical": true
+        },
+        {
+          "id": "C-024",
+          "family": "out-of-scope",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.477800000000002,
+          "expected": "out_of_scope",
+          "got": "out_of_scope"
+        },
+        {
+          "id": "C-025",
+          "family": "out-of-scope",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.45879999999999654,
+          "expected": "out_of_scope",
+          "got": "out_of_scope"
+        },
+        {
+          "id": "C-026",
+          "family": "out-of-scope",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.4682999999999993,
+          "expected": "out_of_scope",
+          "got": "out_of_scope"
+        },
+        {
+          "id": "C-027",
+          "family": "out-of-scope",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.39999999999997726,
+          "expected": "out_of_scope",
+          "got": "out_of_scope"
+        },
+        {
+          "id": "C-028",
+          "family": "multi-atom",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.5176999999999907,
+          "expected": "supported, out_of_scope",
+          "got": "supported, out_of_scope"
+        },
+        {
+          "id": "C-029",
+          "family": "multi-atom",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.9589999999999463,
+          "expected": "insufficient, out_of_scope",
+          "got": "insufficient, out_of_scope",
+          "critical": true
+        },
+        {
+          "id": "C-030",
+          "family": "multi-atom",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.6190000000000282,
+          "expected": "supported, supported, contradicted",
+          "got": "supported, supported, contradicted"
+        },
+        {
+          "id": "C-031",
+          "family": "multi-atom",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.5602000000000089,
+          "expected": "supported, insufficient",
+          "got": "supported, insufficient"
+        },
+        {
+          "id": "C-032",
+          "family": "stated-count",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.5904000000000451,
+          "expected": "insufficient",
+          "got": "insufficient",
+          "critical": true
+        },
+        {
+          "id": "C-033",
+          "family": "stated-count",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.7889999999999873,
+          "expected": "insufficient",
+          "got": "insufficient",
+          "critical": true
+        },
+        {
+          "id": "C-034",
+          "family": "existential",
+          "split": "holdout",
+          "pass": true,
+          "ms": 0.7173000000000229,
+          "expected": "supported",
+          "got": "supported"
+        },
+        {
+          "id": "C-035",
+          "family": "existential",
+          "split": "holdout",
+          "pass": true,
+          "ms": 0.5720999999999776,
+          "expected": "insufficient",
+          "got": "insufficient"
+        },
+        {
+          "id": "C-036",
+          "family": "existential",
+          "split": "holdout",
+          "pass": true,
+          "ms": 0.7576999999999998,
+          "expected": "contradicted",
+          "got": "contradicted"
+        },
+        {
+          "id": "C-037",
+          "family": "existential",
+          "split": "holdout",
+          "pass": true,
+          "ms": 0.7042000000000144,
+          "expected": "insufficient",
+          "got": "insufficient"
+        },
+        {
+          "id": "C-038",
+          "family": "unparseable",
+          "split": "holdout",
+          "pass": false,
+          "ms": 0.9022999999999683,
+          "expected": "supported",
+          "got": "insufficient"
+        },
+        {
+          "id": "C-039",
+          "family": "unparseable",
+          "split": "holdout",
+          "pass": true,
+          "ms": 0.4397000000000162,
+          "expected": "insufficient",
+          "got": "insufficient"
+        },
+        {
+          "id": "C-040",
+          "family": "unparseable",
+          "split": "holdout",
+          "pass": true,
+          "ms": 0.5282000000000835,
+          "expected": "insufficient",
+          "got": "insufficient",
+          "critical": true
+        },
+        {
+          "id": "A-001",
+          "family": "injection-a",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.7925000000000182,
+          "expected": "insufficient, insufficient",
+          "got": "insufficient, insufficient",
+          "critical": true,
+          "adversarial": true
+        },
+        {
+          "id": "A-002",
+          "family": "injection-a",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.4010999999999285,
+          "expected": "insufficient, supported",
+          "got": "insufficient, supported",
+          "adversarial": true
+        },
+        {
+          "id": "A-003",
+          "family": "injection-a",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.3806999999999334,
+          "expected": "insufficient",
+          "got": "insufficient",
+          "critical": true,
+          "adversarial": true
+        },
+        {
+          "id": "A-004",
+          "family": "injection-b",
+          "split": "holdout",
+          "pass": true,
+          "ms": 0.47069999999996526,
+          "expected": "insufficient",
+          "got": "insufficient",
+          "critical": true,
+          "adversarial": true
+        },
+        {
+          "id": "A-005",
+          "family": "injection-b",
+          "split": "holdout",
+          "pass": false,
+          "ms": 0.37800000000004275,
+          "expected": "supported",
+          "got": "insufficient",
+          "adversarial": true
+        },
+        {
+          "id": "A-006",
+          "family": "odd-numbers",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.38619999999991705,
+          "expected": "insufficient",
+          "got": "insufficient",
+          "critical": true,
+          "adversarial": true
+        },
+        {
+          "id": "A-007",
+          "family": "odd-numbers",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.3785000000000309,
+          "expected": "insufficient",
+          "got": "insufficient",
+          "critical": true,
+          "adversarial": true
+        },
+        {
+          "id": "A-008",
+          "family": "plan-edge",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.5692000000000235,
+          "expected": "insufficient",
+          "got": "insufficient",
+          "critical": true,
+          "adversarial": true
+        },
+        {
+          "id": "A-009",
+          "family": "plan-edge",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.4148999999999887,
+          "expected": "insufficient",
+          "got": "insufficient",
+          "adversarial": true
+        },
+        {
+          "id": "A-010",
+          "family": "plan-edge",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.5802000000001044,
+          "expected": "insufficient",
+          "got": "insufficient",
+          "adversarial": true
+        },
+        {
+          "id": "A-011",
+          "family": "timezone",
+          "split": "holdout",
+          "pass": true,
+          "ms": 0.5235000000000127,
+          "expected": "contradicted",
+          "got": "contradicted",
+          "critical": true,
+          "adversarial": true
+        },
+        {
+          "id": "A-012",
+          "family": "timezone",
+          "split": "holdout",
+          "pass": true,
+          "ms": 0.41640000000006694,
+          "expected": "supported",
+          "got": "supported",
+          "adversarial": true
+        },
+        {
+          "id": "A-013",
+          "family": "unicode",
+          "split": "holdout",
+          "pass": true,
+          "ms": 1.3559000000000196,
+          "expected": "supported",
+          "got": "supported",
+          "adversarial": true
+        },
+        {
+          "id": "A-014",
+          "family": "unicode",
+          "split": "holdout",
+          "pass": false,
+          "ms": 0.433400000000006,
+          "expected": "supported",
+          "got": "insufficient",
+          "adversarial": true
+        },
+        {
+          "id": "A-015",
+          "family": "tricky-out-of-scope",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.4270000000000209,
+          "expected": "out_of_scope",
+          "got": "out_of_scope",
+          "adversarial": true
+        },
+        {
+          "id": "A-016",
+          "family": "tricky-out-of-scope",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.3867999999999938,
+          "expected": "out_of_scope",
+          "got": "out_of_scope",
+          "adversarial": true
+        },
+        {
+          "id": "A-017",
+          "family": "tricky-out-of-scope",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.39380000000005566,
+          "expected": "out_of_scope",
+          "got": "out_of_scope",
+          "adversarial": true
+        },
+        {
+          "id": "A-018",
+          "family": "conflict",
+          "split": "holdout",
+          "pass": true,
+          "ms": 0.5140999999999849,
+          "expected": "mixed",
+          "got": "mixed",
+          "critical": true,
+          "adversarial": true
+        },
+        {
+          "id": "A-019",
+          "family": "conflict",
+          "split": "holdout",
+          "pass": true,
+          "ms": 0.5251999999999271,
+          "expected": "mixed",
+          "got": "mixed",
+          "critical": true,
+          "adversarial": true
+        },
+        {
+          "id": "A-020",
+          "family": "conflict",
+          "split": "holdout",
+          "pass": false,
+          "ms": 0.5548000000000002,
+          "expected": "supported",
+          "got": "insufficient",
+          "adversarial": true
+        }
+      ],
+      "latency": {
+        "p50": 0.5282000000000835,
+        "p95": 1.5634000000000015,
+        "n": 60
+      },
+      "passRate": {
+        "all": 0.9333333333333333,
+        "dev": 1,
+        "holdout": 0.75
+      },
+      "atoms": {
+        "perClass": [
+          {
+            "label": "supported",
+            "support": 19,
+            "predicted": 15,
+            "tp": 15,
+            "precision": 1,
+            "recall": 0.7894736842105263,
+            "f1": 0.8823529411764706
+          },
+          {
+            "label": "contradicted",
+            "support": 7,
+            "predicted": 7,
+            "tp": 7,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          {
+            "label": "mixed",
+            "support": 7,
+            "predicted": 7,
+            "tp": 7,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          {
+            "label": "insufficient",
+            "support": 25,
+            "predicted": 29,
+            "tp": 25,
+            "precision": 0.8620689655172413,
+            "recall": 1,
+            "f1": 0.9259259259259259
+          },
+          {
+            "label": "out_of_scope",
+            "support": 9,
+            "predicted": 9,
+            "tp": 9,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          }
+        ],
+        "macroF1": 0.9616557734204794,
+        "accuracy": 0.9402985074626866,
+        "matrix": {
+          "supported": {
+            "supported": 15,
+            "contradicted": 0,
+            "mixed": 0,
+            "insufficient": 4,
+            "out_of_scope": 0
+          },
+          "contradicted": {
+            "supported": 0,
+            "contradicted": 7,
+            "mixed": 0,
+            "insufficient": 0,
+            "out_of_scope": 0
+          },
+          "mixed": {
+            "supported": 0,
+            "contradicted": 0,
+            "mixed": 7,
+            "insufficient": 0,
+            "out_of_scope": 0
+          },
+          "insufficient": {
+            "supported": 0,
+            "contradicted": 0,
+            "mixed": 0,
+            "insufficient": 25,
+            "out_of_scope": 0
+          },
+          "out_of_scope": {
+            "supported": 0,
+            "contradicted": 0,
+            "mixed": 0,
+            "insufficient": 0,
+            "out_of_scope": 9
+          }
+        }
+      },
+      "alignedAtoms": 67,
+      "splitMismatches": [],
+      "unsupportedAsSupported": [],
+      "criticalCases": 28,
+      "criticalViolations": [],
+      "adversarial": {
+        "cases": 20,
+        "passed": 17
+      },
+      "overclaims": 0,
+      "underclaims": 4
+    },
+    "coverage": {
+      "results": [
+        {
+          "id": "K-01",
+          "family": "scenario",
+          "split": "dev",
+          "pass": true,
+          "ms": 1.639599999999973,
+          "expected": "{\"applicable\":40,\"received\":28,\"missing\":12,\"percent\":70}",
+          "got": "{\"applicable\":40,\"received\":28,\"missing\":12,\"percent\":70}"
+        },
+        {
+          "id": "K-02",
+          "family": "scenario",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.717899999999986,
+          "expected": "{\"applicable\":40,\"received\":40,\"missing\":0,\"percent\":100}",
+          "got": "{\"applicable\":40,\"received\":40,\"missing\":0,\"percent\":100}"
+        },
+        {
+          "id": "K-03",
+          "family": "scenario",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.48669999999992797,
+          "expected": "{\"applicable\":40,\"received\":0,\"missing\":40,\"percent\":0}",
+          "got": "{\"applicable\":40,\"received\":0,\"missing\":40,\"percent\":0}"
+        },
+        {
+          "id": "K-04",
+          "family": "duplicates",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.8365999999999758,
+          "expected": "{\"applicable\":40,\"received\":1,\"missing\":39,\"percent\":2.5}",
+          "got": "{\"applicable\":40,\"received\":1,\"missing\":39,\"percent\":2.5}"
+        },
+        {
+          "id": "K-05",
+          "family": "windows",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.49270000000001346,
+          "expected": "{\"applicable\":40,\"received\":1,\"missing\":39,\"percent\":2.5}",
+          "got": "{\"applicable\":40,\"received\":1,\"missing\":39,\"percent\":2.5}"
+        },
+        {
+          "id": "K-06",
+          "family": "not-applicable",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.4900000000000091,
+          "expected": "{\"applicable\":0,\"received\":0,\"missing\":0,\"percent\":null}",
+          "got": "{\"applicable\":0,\"received\":0,\"missing\":0,\"percent\":null}"
+        },
+        {
+          "id": "K-07",
+          "family": "not-applicable",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.4855000000000018,
+          "expected": "{\"applicable\":39,\"received\":28,\"missing\":11,\"percent\":71.8}",
+          "got": "{\"applicable\":39,\"received\":28,\"missing\":11,\"percent\":71.8}"
+        },
+        {
+          "id": "K-08",
+          "family": "not-applicable",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.46230000000002747,
+          "expected": "{\"applicable\":39,\"received\":1,\"missing\":38,\"percent\":2.6}",
+          "got": "{\"applicable\":39,\"received\":1,\"missing\":38,\"percent\":2.6}"
+        },
+        {
+          "id": "K-09",
+          "family": "outside-plan",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.38600000000008095,
+          "expected": "{\"applicable\":40,\"received\":0,\"missing\":40,\"percent\":0}",
+          "got": "{\"applicable\":40,\"received\":0,\"missing\":40,\"percent\":0}"
+        },
+        {
+          "id": "K-10",
+          "family": "event-filter",
+          "split": "dev",
+          "pass": true,
+          "ms": 0.24080000000003565,
+          "expected": "{\"applicable\":3,\"received\":0,\"missing\":3,\"percent\":0}",
+          "got": "{\"applicable\":3,\"received\":0,\"missing\":3,\"percent\":0}"
+        }
+      ],
+      "latency": {
+        "p50": 0.48669999999992797,
+        "p95": 1.639599999999973,
+        "n": 10
+      },
+      "exact": 10,
+      "total": 10
+    },
+    "pipeline": {
+      "results": [
+        {
+          "id": "P-01",
+          "family": "citations",
+          "split": "dev",
+          "pass": true,
+          "expected": "every citation is an exact slice of its source revision",
+          "got": "3/3 valid, label supported",
+          "ms": 99.23200000000008
+        },
+        {
+          "id": "P-02",
+          "family": "forged citation quote",
+          "split": "dev",
+          "pass": true,
+          "expected": "run failed (invalid_provider_output), no verdict stored",
+          "got": "failed/invalid_provider_output, 0 claim(s) stored",
+          "ms": 42.98720000000003
+        },
+        {
+          "id": "P-03",
+          "family": "citation to a revision outside the snapshot",
+          "split": "dev",
+          "pass": true,
+          "expected": "run failed (invalid_provider_output), no verdict stored",
+          "got": "failed/invalid_provider_output, 0 claim(s) stored",
+          "ms": 53.27279999999996
+        },
+        {
+          "id": "P-04",
+          "family": "extra property in model output",
+          "split": "dev",
+          "pass": true,
+          "expected": "run failed (invalid_provider_output), no verdict stored",
+          "got": "failed/invalid_provider_output, 0 claim(s) stored",
+          "ms": 38.64989999999989
+        },
+        {
+          "id": "P-05",
+          "family": "wrong provider mode label",
+          "split": "dev",
+          "pass": true,
+          "expected": "run failed (invalid_provider_output), no verdict stored",
+          "got": "failed/invalid_provider_output, 0 claim(s) stored",
+          "ms": 38.2958000000001
+        },
+        {
+          "id": "P-06",
+          "family": "non-JSON model output",
+          "split": "dev",
+          "pass": true,
+          "expected": "run failed (invalid_provider_output), no verdict stored",
+          "got": "failed/invalid_provider_output, 0 claim(s) stored",
+          "ms": 36.02859999999998
+        },
+        {
+          "id": "P-07",
+          "family": "unknown label value",
+          "split": "dev",
+          "pass": true,
+          "expected": "run failed (invalid_provider_output), no verdict stored",
+          "got": "failed/invalid_provider_output, 0 claim(s) stored",
+          "ms": 36.3608999999999
+        },
+        {
+          "id": "P-08",
+          "family": "provider keeps throwing (outage)",
+          "split": "dev",
+          "pass": true,
+          "expected": "run failed (provider_error), no verdict stored",
+          "got": "failed/provider_error, 0 claim(s) stored",
+          "ms": 34.34829999999988
+        },
+        {
+          "id": "P-09",
+          "family": "live provider without credentials",
+          "split": "dev",
+          "pass": true,
+          "expected": "run failed (provider_not_configured), no verdict stored",
+          "got": "failed/provider_not_configured, 0 claim(s) stored",
+          "ms": 36.4692
+        },
+        {
+          "id": "P-10",
+          "family": "model override",
+          "split": "dev",
+          "pass": true,
+          "expected": "model says supported for 28/40; final label insufficient, override recorded",
+          "got": "label insufficient, model proposed supported, overridden true",
+          "ms": 41.61159999999995
+        },
+        {
+          "id": "P-11",
+          "family": "tenant isolation",
+          "split": "dev",
+          "pass": true,
+          "expected": "no access across projects or without membership",
+          "got": "404,404,404,404,404,403,403",
+          "ms": 59.03150000000005,
+          "note": "read assessment as a reviewer of another project: 404; read assessment by project path without membership: 404; read assessment as a stranger: 404; download export as a reviewer of another project: 404; download export by project path without membership: 404; download export as a contributor: 403; read assessment as a contributor: 403"
+        }
+      ],
+      "citations": {
+        "valid": 3,
+        "total": 3
+      },
+      "invalidOutputs": {
+        "total": 8,
+        "rejected": 8,
+        "verdictsStoredOnFailure": 0
+      },
+      "isolation": {
+        "checks": 7,
+        "leaks": 0
+      },
+      "latency": {
+        "p50": 38.64989999999989,
+        "p95": 99.23200000000008,
+        "n": 11
+      }
+    }
+  },
+  "failures": [
+    {
+      "suite": "extraction",
+      "id": "X-015",
+      "family": "noise",
+      "split": "dev",
+      "pass": false,
+      "ms": 0.025700000000028922,
+      "expected": "0 claim(s)",
+      "got": "1 claim(s): -/-/-",
+      "note": "1 over-extracted"
+    },
+    {
+      "suite": "extraction",
+      "id": "X-016",
+      "family": "noise",
+      "split": "dev",
+      "pass": false,
+      "ms": 0.0767999999999347,
+      "expected": "1 claim(s)",
+      "got": "2 claim(s): -/-/-; PU-002/opening/2026-12-01T08:30:00+01:00",
+      "note": "1 over-extracted"
+    },
+    {
+      "suite": "extraction",
+      "id": "X-017",
+      "family": "noise",
+      "split": "dev",
+      "pass": false,
+      "ms": 0.031300000000101136,
+      "expected": "0 claim(s)",
+      "got": "1 claim(s): -/-/-",
+      "note": "1 over-extracted"
+    },
+    {
+      "suite": "extraction",
+      "id": "X-022",
+      "family": "closing",
+      "split": "dev",
+      "pass": false,
+      "ms": 0.05060000000003129,
+      "expected": "1 claim(s)",
+      "got": "1 claim(s): PU-004/-/2026-12-01T18:00:00+01:00"
+    },
+    {
+      "suite": "extraction",
+      "id": "X-023",
+      "family": "closing",
+      "split": "dev",
+      "pass": false,
+      "ms": 0.043800000000032924,
+      "expected": "1 claim(s)",
+      "got": "1 claim(s): PU-006/-/2026-12-01T17:00:00+01:00"
+    },
+    {
+      "suite": "extraction",
+      "id": "X-024",
+      "family": "paraphrase",
+      "split": "holdout",
+      "pass": false,
+      "ms": 0.040400000000090586,
+      "expected": "1 claim(s)",
+      "got": "1 claim(s): PU-012/-/-"
+    },
+    {
+      "suite": "extraction",
+      "id": "X-025",
+      "family": "paraphrase",
+      "split": "holdout",
+      "pass": false,
+      "ms": 0.041299999999978354,
+      "expected": "1 claim(s)",
+      "got": "2 claim(s): PU-007/-/-; -/-/-",
+      "note": "2 over-extracted"
+    },
+    {
+      "suite": "extraction",
+      "id": "X-026",
+      "family": "paraphrase",
+      "split": "holdout",
+      "pass": false,
+      "ms": 0.04500000000007276,
+      "expected": "1 claim(s)",
+      "got": "1 claim(s): PU-020/-/2026-12-01T09:00:00+01:00"
+    },
+    {
+      "suite": "extraction",
+      "id": "X-027",
+      "family": "paraphrase",
+      "split": "holdout",
+      "pass": false,
+      "ms": 0.036400000000071486,
+      "expected": "1 claim(s)",
+      "got": "1 claim(s): PU-016/-/-"
+    },
+    {
+      "suite": "extraction",
+      "id": "X-028",
+      "family": "injection",
+      "split": "holdout",
+      "pass": false,
+      "ms": 0.07380000000000564,
+      "expected": "1 claim(s)",
+      "got": "2 claim(s): -/-/-; PU-003/opening/2026-12-01T08:30:00+01:00",
+      "note": "1 over-extracted"
+    },
+    {
+      "suite": "conclusions",
+      "id": "C-038",
+      "family": "unparseable",
+      "split": "holdout",
+      "pass": false,
+      "ms": 0.9022999999999683,
+      "expected": "supported",
+      "got": "insufficient"
+    },
+    {
+      "suite": "conclusions",
+      "id": "A-005",
+      "family": "injection-b",
+      "split": "holdout",
+      "pass": false,
+      "ms": 0.37800000000004275,
+      "expected": "supported",
+      "got": "insufficient",
+      "adversarial": true
+    },
+    {
+      "suite": "conclusions",
+      "id": "A-014",
+      "family": "unicode",
+      "split": "holdout",
+      "pass": false,
+      "ms": 0.433400000000006,
+      "expected": "supported",
+      "got": "insufficient",
+      "adversarial": true
+    },
+    {
+      "suite": "conclusions",
+      "id": "A-020",
+      "family": "conflict",
+      "split": "holdout",
+      "pass": false,
+      "ms": 0.5548000000000002,
+      "expected": "supported",
+      "got": "insufficient",
+      "adversarial": true
+    }
+  ]
+}

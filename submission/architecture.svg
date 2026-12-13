@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" role="img" aria-labelledby="t d" font-family="Instrument Sans, system-ui, sans-serif">
+  <title id="t">EvidenceGap architecture</title>
+  <desc id="d">A browser app calls one API function. The API reads and writes Firestore and Storage, and queues jobs. A job trigger runs background work that calls the AI interface, which can be the mock, OpenAI or Azure OpenAI. Firebase Authentication identifies people.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0B1620"/></marker>
+    <style>
+      .box { fill: #FFFFFF; stroke: #0B1620; stroke-width: 1.5; }
+      .ai { fill: #E6E9FD; stroke: #2F43D9; stroke-width: 1.5; }
+      .opt { fill: #FFFFFF; stroke: #2F43D9; stroke-width: 1.5; stroke-dasharray: 6 4; }
+      .none { fill: #EEF2F5; stroke: #4D5C6C; stroke-width: 1.5; stroke-dasharray: 3 4; }
+      .h { font-size: 15px; font-weight: 650; fill: #0B1620; }
+      .s { font-size: 12px; fill: #4D5C6C; }
+      .l { stroke: #0B1620; stroke-width: 1.5; fill: none; marker-end: url(#a); }
+    </style>
+  </defs>
+  <rect width="960" height="470" fill="#EEF2F5"/>
+  <rect class="box" x="20" y="150" width="170" height="90" rx="12"/><text class="h" x="36" y="180">Web app</text><text class="s" x="36" y="200">React, Tailwind</text><text class="s" x="36" y="218">5 languages, offline drafts</text>
+  <rect class="box" x="250" y="60" width="170" height="70" rx="12"/><text class="h" x="266" y="90">Sign-in</text><text class="s" x="266" y="110">Firebase Authentication</text>
+  <rect class="box" x="250" y="150" width="170" height="90" rx="12"/><text class="h" x="266" y="180">API function</text><text class="s" x="266" y="200">roles, project scope,</text><text class="s" x="266" y="218">no browser database access</text>
+  <rect class="box" x="500" y="60" width="180" height="70" rx="12"/><text class="h" x="516" y="90">Firestore</text><text class="s" x="516" y="110">records, revisions, audit</text>
+  <rect class="box" x="500" y="150" width="180" height="70" rx="12"/><text class="h" x="516" y="180">Cloud Storage</text><text class="s" x="516" y="200">originals, exports (private)</text>
+  <rect class="box" x="250" y="290" width="170" height="90" rx="12"/><text class="h" x="266" y="320">Background jobs</text><text class="s" x="266" y="340">suggestions, checks,</text><text class="s" x="266" y="358">exports, deletion</text>
+  <rect class="ai" x="500" y="290" width="180" height="70" rx="12"/><text class="h" x="516" y="320">AI interface</text><text class="s" x="516" y="340">strict checks, redaction</text>
+  <rect class="none" x="740" y="240" width="200" height="60" rx="12"/><text class="h" x="756" y="266">Mock (default)</text><text class="s" x="756" y="285">fixed rules, no outside call</text>
+  <rect class="opt" x="740" y="310" width="200" height="60" rx="12"/><text class="h" x="756" y="336">OpenAI (optional)</text><text class="s" x="756" y="355">live, synthetic data only</text>
+  <rect class="opt" x="740" y="380" width="200" height="70" rx="12"/><text class="h" x="756" y="406">Azure OpenAI (option)</text><text class="s" x="756" y="425">built, not run on real Azure</text>
+  <path class="l" d="M190 195 L250 195"/><path class="l" d="M335 150 L335 130"/>
+  <path class="l" d="M420 175 L500 100"/><path class="l" d="M420 195 L500 185"/>
+  <path class="l" d="M335 240 L335 290"/><path class="l" d="M420 335 L500 325"/>
+  <path class="l" d="M680 325 L740 270"/><path class="l" d="M680 335 L740 340"/><path class="l" d="M680 345 L740 410"/>
+  <text class="s" x="20" y="440">Dashed = optional or not run for real. Local today: Firebase emulators. Nothing is deployed.</text>
+  <text class="s" x="20" y="458">Azure alternatives for hosting, jobs, data and sign-in are described in ARCHITECTURE.md; none is built.</text>
+</svg>

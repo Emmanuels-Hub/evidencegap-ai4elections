@@ -1,0 +1,12 @@
+[
+  { "id": "K-01", "family": "scenario", "split": "dev", "plan": "demo40", "world": [[1, 28, "08:30"]], "expect": { "applicable": 40, "received": 28, "missing": 12, "percent": 70 } },
+  { "id": "K-02", "family": "scenario", "split": "dev", "plan": "demo40", "world": [[1, 40, "08:30"]], "expect": { "applicable": 40, "received": 40, "missing": 0, "percent": 100 } },
+  { "id": "K-03", "family": "scenario", "split": "dev", "plan": "demo40", "world": [], "expect": { "applicable": 40, "received": 0, "missing": 40, "percent": 0 } },
+  { "id": "K-04", "family": "duplicates", "split": "dev", "plan": "demo40", "world": [[1, 1, "08:30"], [1, 1, "08:35"], [1, 1, "09:00"]], "expect": { "applicable": 40, "received": 1, "missing": 39, "percent": 2.5 } },
+  { "id": "K-05", "family": "windows", "split": "dev", "plan": "demo40", "world": [[1, 1, "12:00"], [2, 2, "07:59"], [3, 3, "08:00"]], "expect": { "applicable": 40, "received": 1, "missing": 39, "percent": 2.5 } },
+  { "id": "K-06", "family": "not-applicable", "split": "dev", "plan": "allNA", "world": [[1, 5, "08:30"]], "expect": { "applicable": 0, "received": 0, "missing": 0, "percent": null } },
+  { "id": "K-07", "family": "not-applicable", "split": "dev", "plan": "demo40-PU040-NA", "world": [[1, 28, "08:30"]], "expect": { "applicable": 39, "received": 28, "missing": 11, "percent": 71.8 } },
+  { "id": "K-08", "family": "not-applicable", "split": "dev", "plan": "demo40-PU001-NA", "world": [[1, 2, "08:30"]], "expect": { "applicable": 39, "received": 1, "missing": 38, "percent": 2.6 } },
+  { "id": "K-09", "family": "outside-plan", "split": "dev", "plan": "demo40", "world": [], "extra": [{ "loc": "ZZ-999", "t": "08:30" }], "expect": { "applicable": 40, "received": 0, "missing": 40, "percent": 0 } },
+  { "id": "K-10", "family": "event-filter", "split": "dev", "plan": "twoEvents", "filter": "closing", "world": [[1, 3, "08:30"]], "expect": { "applicable": 3, "received": 0, "missing": 3, "percent": 0 } }
+]

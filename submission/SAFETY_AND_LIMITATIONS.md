@@ -28,7 +28,7 @@ Updated 2026-11-28. Items are unchecked where they have not been verified. **Not
 | Drafts and queued reports kept in the browser | Reporters on shared devices | Medium | Medium | Removed on send and on sign-out; text only; the screen says where it is kept | Anyone using the same browser profile before sign-out can read it |
 
 ## 2b. Human roles, errors, complaints and harm
-Named roles, how errors and complaints are handled, and escalation are in `docs/ROLES_AND_ESCALATION.md` (names to be filled in by the team). In the software, anyone signed in can use **Report a problem**; it goes to the reviewer role, the person sees when it is answered, closing needs a written reason, and a closed report never changes. The audit trail records that a report was filed and handled, never its words. Proposed response targets (not measured): privacy or harm reports the same working day, others within three working days. Not yet tested with real users.
+Named roles, how errors and complaints are handled, and escalation are in `docs/ROLES_AND_ESCALATION.md` (team: Emmanuel Audu, software engineer, and Daniel Audu, research and system architect). In the software, anyone signed in can use **Report a problem**; it goes to the reviewer role, the person sees when it is answered, closing needs a written reason, and a closed report never changes. The audit trail records that a report was filed and handled, never its words. Proposed response targets (not measured): privacy or harm reports the same working day, others within three working days. Not yet tested with real users.
 
 ## 3. Privacy and data protection
 - Personal data handled: member emails (visible to admins), pseudonymous source labels, and free text that reporters write (may contain anything).

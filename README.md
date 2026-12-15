@@ -32,7 +32,7 @@ Then open http://localhost:5173/ and sign in (password `demo-password-123`, emul
 - **Data:** synthetic only. Project-made scenario and evaluation cases plus the organisers' starter `incident_reports_synthetic.csv` and `polling_units_synthetic.csv` ([data sheet](submission/DATASHEET.md)).
 - **Results:** see [evidence and its limits](submission/EVIDENCE.md), including failure cases.
 - **Accessibility and languages:** English, Nigerian Pidgin, Hausa, Yorùbá and Igbo screens (drafts, not yet checked by native speakers), plain-language help, a Listen button, keyboard and axe checks.
-- **Team and contributions:** see [roles and escalation](docs/ROLES_AND_ESCALATION.md).
+- **Team and contributions:** Emmanuel Audu (software engineer) and Daniel Audu (research and system architect). Responsibilities for review, complaints and security are in [roles and escalation](docs/ROLES_AND_ESCALATION.md). Built with Claude Code (Anthropic).
 - **Licence and acknowledgements:** MIT for code, CC BY 4.0 for documentation and data ([LICENSE](LICENSE)). Starter data © Rise Networks, CC BY 4.0.
 
 ## What is and is not done

@@ -12,15 +12,23 @@ Written 2026-11-28 to meet the hackathon rule that teams name the human roles re
 
 The software never decides by itself. Every suggestion from a computer waits for a person; every person's decision is saved as a new, dated revision with a reason where one is needed, and nothing is overwritten.
 
-## Named people (fill in)
-| Responsibility | Role in the software | Named person and contact |
+## The team
+| Name | Role in the project |
+|---|---|
+| Emmanuel Audu | Software engineer |
+| Daniel Audu | Research and system architect |
+
+The two team members share the responsibilities below. Each row names both; they decide between themselves who takes a given case, and the person who takes it records that in the audit trail by acting under their own account.
+
+## Named people
+| Responsibility | Role in the software | Named people (contact: through the project repository until a team address is published) |
 |---|---|---|
-| Reviews AI suggestions and decides | Reviewer | ____________ |
-| Answers problem reports (the complaints owner) | Reviewer | ____________ |
-| Manages members, plan and deletion | Admin | ____________ |
-| Data protection contact (access, correction, deletion requests) | Admin | ____________ |
-| Security contact (vulnerabilities, suspected misuse) | Admin | ____________ |
-| Legal and electoral-law questions | Outside the software (project owner) | ____________ |
+| Reviews AI suggestions and decides | Reviewer | Emmanuel Audu and Daniel Audu |
+| Answers problem reports (the complaints owner) | Reviewer | Emmanuel Audu and Daniel Audu |
+| Manages members, plan and deletion | Admin | Emmanuel Audu and Daniel Audu |
+| Data protection contact (access, correction, deletion requests) | Admin | Emmanuel Audu and Daniel Audu |
+| Security contact (vulnerabilities, suspected misuse) | Admin | Emmanuel Audu and Daniel Audu |
+| Legal and electoral-law questions | Outside the software (project owner) | Emmanuel Audu and Daniel Audu |
 
 ## Errors
 - A person who thinks a result is wrong uses **Report a problem** (in the menu footer). It goes to the reviewer role, shows as "Waiting for a reviewer", and the person can see when it is answered.

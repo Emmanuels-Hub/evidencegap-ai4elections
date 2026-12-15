@@ -17,7 +17,7 @@ Status as of 2026-12-13. "Needs you" means something only the team can do.
 | Methodology | Done: `submission/METHODOLOGY.md` |
 | Evidence: metrics, test sets, screenshots, failure cases | Done: `submission/EVIDENCE.md`, `submission/screenshots/`, `docs/TRIAGE_EVAL.md`, `docs/LANGUAGE_EVAL.md` |
 | Model / System Card | Done: `submission/MODEL_CARD.md` |
-| Responsible-AI roles, complaints and data protection (participant rules 7.2 and 7.6) | Written: `docs/ROLES_AND_ESCALATION.md` (**needs you** to fill in names and contacts) and `docs/DATA_PROTECTION_STATEMENT.md` (**needs you** to get it reviewed by someone qualified) |
+| Responsible-AI roles, complaints and data protection (participant rules 7.2 and 7.6) | Written: `docs/ROLES_AND_ESCALATION.md` (team names filled in: Emmanuel Audu and Daniel Audu; **still needs a contact address**) and `docs/DATA_PROTECTION_STATEMENT.md` (**needs you** to get it reviewed by someone qualified) |
 | One-page summary for non-engineer judges | Done: `submission/JUDGE_SUMMARY.md` |
 | Safety and Limitations (signed) | Written: `submission/SAFETY_AND_LIMITATIONS.md`. **Needs you** to sign. |
 | Data Sheet | Done: `submission/DATASHEET.md` |

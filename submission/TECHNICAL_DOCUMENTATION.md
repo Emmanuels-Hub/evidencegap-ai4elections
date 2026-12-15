@@ -3,7 +3,8 @@
 Track 5, Election Observation and Citizen Accountability. Prototype, synthetic data only. Written 2026-12-13 and
 follows the organisers' `ARCHITECTURE.md` and `API_REFERENCE_TEMPLATE.md` templates.
 
-- **Live demo:** https://evidencegap-pilot-7k2.web.app (Firebase Hosting and Cloud Functions, us-central1; the labelled **mock AI** (deterministic stand-in, no outside calls; chosen by the owner to avoid AI cost; the live OpenAI provider is built and switchable with `PROVIDER_MODE=live`); synthetic data). Ask the team for a demo sign-in.
+- **Live demo (Azure):** https://evidencegap-aggsecg5bfadhsbk.southafricanorth-01.azurewebsites.net . A small Node.js web app on Azure App Service (Linux, Free F1, South Africa North) that serves the built web app and forwards `/api/*` to the Firebase backend. Source: `deploy/azure/`.
+- **Live demo (Firebase):** https://evidencegap-pilot-7k2.web.app (Firebase Hosting and Cloud Functions, us-central1; the labelled **mock AI** (deterministic stand-in, no outside calls; chosen by the owner to avoid AI cost; the live OpenAI provider is built and switchable with `PROVIDER_MODE=live`); synthetic data). Ask the team for a demo sign-in.
 - **Local demo:** `npm install` then `npm run demo` (emulators, labelled mock AI, no outside calls). Details in `README.md`.
 - Related documents: [Methodology](METHODOLOGY.md) · [Evidence](EVIDENCE.md) · [System card](MODEL_CARD.md) · [Safety and limitations](SAFETY_AND_LIMITATIONS.md) · [Data sheet](DATASHEET.md) · [Architecture diagram](architecture.svg) · [API contract](../docs/API_CONTRACT.md) · [Data model](../docs/DATA_MODEL.md) · [State machines](../docs/STATE_MACHINES.md) · [Security](../docs/SECURITY.md) · [Decisions](../docs/DECISIONS.md).
 
@@ -68,7 +69,8 @@ Named roles and escalation: `docs/ROLES_AND_ESCALATION.md`.
 - **Checks run:** security rules tests, cross-project tests and an axe accessibility scan in the end-to-end suite. No independent penetration test yet.
 
 ## 7. Deployment and operations
-- **Hosted:** Firebase project `evidencegap-pilot-7k2`. Hosting serves the web build and rewrites `/api/**` to the `api` function. Functions run in us-central1 (512 MiB, at most 10 instances for `api` and 5 for jobs). Health check: `GET /api/v1/health/live`.
+- **Azure (front end only):** `deploy/azure/server.js` serves the static build and proxies `/api/*`; build and package with `npm run build -w @evidencegap/web` then `node deploy/azure/package.mjs`; upload `deploy/azure/app.zip` to the App Service. The data, sign-in, jobs and AI provider stay on Firebase. Moving them to Azure (Functions, Cosmos DB, Blob Storage, Azure OpenAI) is planned work, not done.
+- **Hosted (backend):** Firebase project `evidencegap-pilot-7k2`. Hosting serves the web build and rewrites `/api/**` to the `api` function. Functions run in us-central1 (512 MiB, at most 10 instances for `api` and 5 for jobs). Health check: `GET /api/v1/health/live`.
 - **Mode:** the hosted demo currently runs `PROVIDER_MODE=mock`; `PROVIDER_MODE=live` turns on the live AI (key from Secret Manager); `SYNTHETIC_MODE=true` marks the deployment as demo-only.
 - **Deploy:** `npm run predeploy` (11 checks), then `firebase deploy`. Runbook: `docs/DEPLOY_RUNBOOK.md`; restore: `docs/RUNBOOK_RESTORE.md`.
 - **Demo data:** `scripts/load-hosted.ps1` loads the synthetic 40-place scenario through the real API (owner runs it).

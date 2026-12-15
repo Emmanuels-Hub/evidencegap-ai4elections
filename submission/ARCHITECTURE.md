@@ -13,6 +13,8 @@ Written 2026-12-01. The organisers say judges will ask which Azure services are 
 | Sign-in | Firebase Authentication | Email and password; roles are stored per project on the server | Auth emulator |
 | AI | One interface, three implementations | **Mock** (default, free, fixed rules); **OpenAI** (live, optional); **Azure OpenAI** (live, optional, same code path, guarded: the key is only ever sent to an https `*.openai.azure.com` or `*.cognitiveservices.azure.com` host) | Mock by default |
 
+**Update 2026-12-15 (Azure):** the web app is also hosted on **Azure App Service** (Linux, Free F1, South Africa North) in the team's resource group `rg-ai4elections-team-EvidenceGap`, at https://evidencegap-aggsecg5bfadhsbk.southafricanorth-01.azurewebsites.net. It serves the static build and forwards `/api/*` to the Firebase backend. Data, sign-in, background jobs and the AI provider are still on Firebase; no Azure AI service is used yet (Azure OpenAI is built but needs a resource request to the organisers). Source: `deploy/azure/`.
+
 **Update 2026-12-13:** deployed on Firebase project `evidencegap-pilot-7k2` (Blaze plan, us-central1): Hosting, the `api` and `dispatchJob` functions, Firestore, Storage and Auth, first with the live OpenAI provider (`gpt-5.4-nano`), then switched to the labelled mock AI the same day to avoid cost and synthetic data only. Azure was not used: no Azure access was provided in time. Full technical documentation: `submission/TECHNICAL_DOCUMENTATION.md`.
 
 ## Azure: the honest position

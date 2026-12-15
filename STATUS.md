@@ -460,3 +460,5 @@ Hosted demo, later the same day: switched the live model to `gpt-5.4-nano` for c
 Hosted demo switched to the mock AI (2026-12-13, owner's decision to avoid AI cost): `PROVIDER_MODE=mock` in the hosted functions env, functions redeployed; health reports `providerMode: mock`. Demo data is loaded by the owner with `scripts/load-hosted.ps1`.
 
 Public repository (2026-12-13): https://github.com/Emmanuels-Hub/evidencegap-ai4elections, one clean commit with no confidential material. The earlier private repository stays private as a working copy.
+
+Azure (2026-12-15): web front end deployed by the owner through the Azure portal to App Service in `rg-ai4elections-team-EvidenceGap`; it serves the build and proxies `/api/*` to Firebase. Azure CLI creation was blocked by the organisers' MFA policy for guest accounts, so the owner created it in the portal. Checked: home 200, health ok via Azure, unsigned API 401, sign-in page renders with no console errors. Not checked by Claude: signed-in screens on the Azure address.

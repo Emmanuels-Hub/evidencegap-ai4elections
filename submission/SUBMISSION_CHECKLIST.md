@@ -1,6 +1,8 @@
 # Submission checklist (organiser requirements for 13 Dec 2026)
 
 Status as of 2026-12-13. "Needs you" means something only the team can do.
+**Azure demo URL (2026-12-15): https://evidencegap-aggsecg5bfadhsbk.southafricanorth-01.azurewebsites.net** (web app on Azure App Service, backend on Firebase). Firebase URL: https://evidencegap-pilot-7k2.web.app. Both show the same data.
+
 **Hosted demo data loaded 2026-12-13:** 40-place plan, 28 synthetic reports, claims confirmed; coverage 28 of 40.
 
 **Deadline (organisers, 9 Dec): Monday 14 December 2026, 12:00 noon. What to submit (10 Dec): the deployment URL plus the project repository URL. The submission link or form had not been published as of 13 Dec; watch the organisers' announcements.**
